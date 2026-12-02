@@ -12,6 +12,7 @@ Welcome to my **LeetCode Solutions Repository**!
 Here you'll find structured, high-quality solutions to problems from [LeetCode](https://leetcode.com/u/Moavia_Amir/), written primarily in Python 🐍.  
 Each solution is crafted for clarity, efficiency, and learning — ideal for mastering data structures and algorithms.
 
+Start with the [Coding Moves project page](https://codingmoves.com/open-source/leetcode-solutions/) for the public project overview, then browse a difficulty folder and open a problem directory. The repository is a growing learning archive: not every existing solution yet follows the same explanatory format.
 
 ---
 
@@ -38,12 +39,16 @@ LeetCode-Solutions/
 │   └── 10_Regular_Expression_Matching.py
 ├── README.md
 ```
-## 📄 Each Solution File Includes:
+## 📄 Learning convention for new solutions
 
-- ✅ **Problem link**
-- 📋 **Summary of the problem**
-- 🧠 **Brute-force and optimized approaches**
-- 💬 **Code with inline comments**
+New solutions should include a link to the original LeetCode problem, a brief
+original summary, assumptions, an approach explanation, time and space
+complexity, and tested code. Where it teaches a useful trade-off, include a
+brute-force approach before the optimized one.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. It keeps
+new work consistent without copying LeetCode problem statements into this
+repository.
 ---
 
 ## 🧠 My Strategy
